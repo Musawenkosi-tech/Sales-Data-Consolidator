@@ -1,0 +1,198 @@
+Date,Time,SKU,ProductName,QtySold,UnitPrice,Store
+01/06/2026,12:14:08,CT-WHT-M,Classic Tee - White,1,18.99,Downtown
+01/06/2026,15:02:01,CT-WHT-M,Classic Tee - White,5,18.99,Downtown
+01/06/2026,18:01:35,CT-WHT-M,Classic Tee - White,2,18.99,Downtown
+01/06/2026,16:37:17,TOTE-NAT,Canvas Tote Bag,5,22.00,Downtown
+01/06/2026,14:17:09,CT-BLK-M,Classic Tee - Black,2,18.99,Downtown
+01/06/2026,15:06:22,TOTE-NAT,Canvas Tote Bag,3,22.00,Downtown
+01/06/2026,09:46:29,BELT-BRN,Leather Belt,5,29.99,Downtown
+01/06/2026,13:53:40,CT-WHT-M,Classic Tee - White,4,18.99,Downtown
+02/06/2026,10:02:42,BELT-BRN,Leather Belt,5,29.99,Downtown
+02/06/2026,12:55:06,TOTE-NAT,Canvas Tote Bag,3,22.00,Downtown
+02/06/2026,14:10:23,RS-BLK-M,Running Shorts,3,24.99,Downtown
+02/06/2026,20:59:43,BELT-BRN,Leather Belt,2,29.99,Downtown
+02/06/2026,17:46:15,CT-WHT-M,Classic Tee - White,5,18.99,Downtown
+02/06/2026,19:44:35,DJ-BLU-L,Denim Jacket,4,64.50,Downtown
+02/06/2026,09:14:52,TOTE-NAT,Canvas Tote Bag,3,22.00,Downtown
+03/06/2026,12:58:36,BELT-BRN,Leather Belt,4,29.99,Downtown
+03/06/2026,15:56:58,BELT-BRN,Leather Belt,2,29.99,Downtown
+03/06/2026,12:47:35,FH-GRY-L,Fleece Hoodie,2,47.00,Downtown
+04/06/2026,18:25:23,BEAN-GRY,Wool Beanie,5,16.50,Downtown
+04/06/2026,10:48:03,TOTE-NAT,Canvas Tote Bag,2,22.00,Downtown
+04/06/2026,19:27:38,CT-WHT-M,Classic Tee - White,2,18.99,Downtown
+04/06/2026,16:33:16,CT-WHT-M,Classic Tee - White,4,18.99,Downtown
+04/06/2026,17:48:17,CT-BLK-M,Classic Tee - Black,1,18.99,Downtown
+04/06/2026,11:29:00,BELT-BRN,Leather Belt,1,29.99,Downtown
+04/06/2026,17:58:06,BEAN-GRY,Wool Beanie,5,16.50,Downtown
+05/06/2026,11:23:48,BEAN-GRY,Wool Beanie,5,16.50,Downtown
+05/06/2026,17:58:00,DJ-BLU-L,Denim Jacket,5,64.50,Downtown
+05/06/2026,14:56:53,BELT-BRN,Leather Belt,,29.99,Downtown
+05/06/2026,18:05:05,BEAN-GRY,Wool Beanie,2,16.50,Downtown
+05/06/2026,17:49:08,FH-GRY-L,Fleece Hoodie,1,47.00,Downtown
+05/06/2026,11:16:33,DJ-BLU-L,Denim Jacket,4,64.50,Downtown
+05/06/2026,20:44:12,RS-BLK-M,Running Shorts,2,24.99,Downtown
+05/06/2026,19:23:28,BEAN-GRY,Wool Beanie,4,16.50,Downtown
+05/06/2026,10:21:01,FH-GRY-L,Fleece Hoodie,1,47.00,Downtown
+06/06/2026,10:45:40,TOTE-NAT,Canvas Tote Bag,5,22.00,Downtown
+06/06/2026,09:55:21,CT-BLK-M,Classic Tee - Black,2,18.99,Downtown
+06/06/2026,19:31:13,CT-WHT-M,Classic Tee - White,5,18.99,Downtown
+06/06/2026,12:50:30,DJ-BLU-L,Denim Jacket,5,64.50,Downtown
+06/06/2026,19:27:22,RS-BLK-M,Running Shorts,2,24.99,Downtown
+06/06/2026,20:03:43,RS-BLK-M,Running Shorts,4,24.99,Downtown
+06/06/2026,14:51:55,CT-WHT-M,Classic Tee - White,1,18.99,Downtown
+07/06/2026,16:08:27,TOTE-NAT,Canvas Tote Bag,2,22.00,Downtown
+07/06/2026,10:28:51,DJ-BLU-L,Denim Jacket,3,64.50,Downtown
+07/06/2026,17:53:00,CT-WHT-M,Classic Tee - White,1,18.99,Downtown
+08/06/2026,16:13:55,TOTE-NAT,Canvas Tote Bag,2,22.00,Downtown
+08/06/2026,09:24:16,RS-BLK-M,Running Shorts,1,24.99,Downtown
+08/06/2026,20:50:35,FH-GRY-L,Fleece Hoodie,3,47.00,Downtown
+09/06/2026,12:03:37,FH-GRY-L,Fleece Hoodie,2,47.00,Downtown
+09/06/2026,18:30:32,CT-BLK-M,Classic Tee - Black,3,18.99,Downtown
+09/06/2026,10:54:11,DJ-BLU-L,Denim Jacket,1,64.50,Downtown
+09/06/2026,12:25:07,CT-WHT-M,Classic Tee - White,5,18.99,Downtown
+09/06/2026,18:05:26,TOTE-NAT,Canvas Tote Bag,5,22.00,Downtown
+09/06/2026,20:20:15,BELT-BRN,Leather Belt,3,29.99,Downtown
+09/06/2026,19:19:29,BEAN-GRY,Wool Beanie,4,16.50,Downtown
+09/06/2026,18:36:06,BELT-BRN,Leather Belt,,29.99,Downtown
+10/06/2026,14:56:04,TOTE-NAT,Canvas Tote Bag,5,22.00,Downtown
+10/06/2026,16:53:34,TOTE-NAT,Canvas Tote Bag,3,22.00,Downtown
+10/06/2026,19:33:00,BEAN-GRY,Wool Beanie,5,16.50,Downtown
+11/06/2026,11:16:07,BEAN-GRY,Wool Beanie,1,16.50,Downtown
+11/06/2026,13:38:13,CT-WHT-M,Classic Tee - White,5,18.99,Downtown
+11/06/2026,13:32:31,BELT-BRN,Leather Belt,2,29.99,Downtown
+11/06/2026,15:53:17,BEAN-GRY,Wool Beanie,1,16.50,Downtown
+11/06/2026,11:40:16,CT-BLK-M,Classic Tee - Black,1,18.99,Downtown
+11/06/2026,15:35:00,DJ-BLU-L,Denim Jacket,4,64.50,Downtown
+11/06/2026,20:57:09,CT-WHT-M,Classic Tee - White,1,18.99,Downtown
+11/06/2026,11:27:08,CT-BLK-M,Classic Tee - Black,3,18.99,Downtown
+12/06/2026,09:57:22,BEAN-GRY,Wool Beanie,3,16.50,Downtown
+12/06/2026,14:49:35,TOTE-NAT,Canvas Tote Bag,2,22.00,Downtown
+12/06/2026,12:55:10,RS-BLK-M,Running Shorts,5,24.99,Downtown
+13/06/2026,20:59:21,DJ-BLU-L,Denim Jacket,,64.50,Downtown
+13/06/2026,20:06:24,RS-BLK-M,Running Shorts,2,24.99,Downtown
+13/06/2026,16:22:19,CT-BLK-M,Classic Tee - Black,4,18.99,Downtown
+13/06/2026,12:25:21,TOTE-NAT,Canvas Tote Bag,,22.00,Downtown
+13/06/2026,13:22:41,BEAN-GRY,Wool Beanie,1,16.50,Downtown
+13/06/2026,09:07:56,RS-BLK-M,Running Shorts,5,24.99,Downtown
+13/06/2026,13:02:06,BEAN-GRY,Wool Beanie,2,16.50,Downtown
+13/06/2026,14:27:38,RS-BLK-M,Running Shorts,3,24.99,Downtown
+13/06/2026,12:16:02,CT-WHT-M,Classic Tee - White,4,18.99,Downtown
+14/06/2026,17:43:46,RS-BLK-M,Running Shorts,1,24.99,Downtown
+14/06/2026,19:58:21,TOTE-NAT,Canvas Tote Bag,3,22.00,Downtown
+14/06/2026,13:32:19,BELT-BRN,Leather Belt,1,29.99,Downtown
+14/06/2026,13:35:08,RS-BLK-M,Running Shorts,3,24.99,Downtown
+14/06/2026,15:43:47,TOTE-NAT,Canvas Tote Bag,4,22.00,Downtown
+14/06/2026,15:35:53,DJ-BLU-L,Denim Jacket,5,64.50,Downtown
+14/06/2026,15:50:37,CT-BLK-M,Classic Tee - Black,3,18.99,Downtown
+14/06/2026,19:13:32,BELT-BRN,Leather Belt,4,29.99,Downtown
+15/06/2026,19:40:39,DJ-BLU-L,Denim Jacket,1,64.50,Downtown
+15/06/2026,12:43:19,BELT-BRN,Leather Belt,1,29.99,Downtown
+15/06/2026,09:15:30,TOTE-NAT,Canvas Tote Bag,2,22.00,Downtown
+15/06/2026,19:36:12,CT-WHT-M,Classic Tee - White,4,18.99,Downtown
+15/06/2026,11:41:44,RS-BLK-M,Running Shorts,4,24.99,Downtown
+15/06/2026,12:11:51,CT-BLK-M,Classic Tee - Black,1,18.99,Downtown
+16/06/2026,10:29:08,FH-GRY-L,Fleece Hoodie,1,47.00,Downtown
+16/06/2026,18:20:48,FH-GRY-L,Fleece Hoodie,5,47.00,Downtown
+16/06/2026,17:27:53,FH-GRY-L,Fleece Hoodie,5,47.00,Downtown
+16/06/2026,16:28:16,FH-GRY-L,Fleece Hoodie,2,47.00,Downtown
+16/06/2026,17:31:40,TOTE-NAT,Canvas Tote Bag,3,22.00,Downtown
+16/06/2026,20:18:15,TOTE-NAT,Canvas Tote Bag,3,22.00,Downtown
+16/06/2026,17:05:08,BEAN-GRY,Wool Beanie,3,16.50,Downtown
+16/06/2026,11:45:13,DJ-BLU-L,Denim Jacket,2,64.50,Downtown
+17/06/2026,16:26:03,RS-BLK-M,Running Shorts,4,24.99,Downtown
+17/06/2026,18:44:01,TOTE-NAT,Canvas Tote Bag,4,22.00,Downtown
+17/06/2026,14:19:48,RS-BLK-M,Running Shorts,,24.99,Downtown
+18/06/2026,17:51:38,RS-BLK-M,Running Shorts,5,24.99,Downtown
+18/06/2026,15:31:01,TOTE-NAT,Canvas Tote Bag,4,22.00,Downtown
+18/06/2026,15:46:10,RS-BLK-M,Running Shorts,3,24.99,Downtown
+18/06/2026,17:01:58,FH-GRY-L,Fleece Hoodie,2,47.00,Downtown
+18/06/2026,09:05:41,RS-BLK-M,Running Shorts,5,24.99,Downtown
+18/06/2026,11:03:16,RS-BLK-M,Running Shorts,2,24.99,Downtown
+19/06/2026,14:48:56,BELT-BRN,Leather Belt,2,29.99,Downtown
+19/06/2026,15:16:53,RS-BLK-M,Running Shorts,3,24.99,Downtown
+19/06/2026,17:03:22,CT-WHT-M,Classic Tee - White,,18.99,Downtown
+19/06/2026,19:02:48,TOTE-NAT,Canvas Tote Bag,1,22.00,Downtown
+19/06/2026,09:39:09,CT-BLK-M,Classic Tee - Black,2,18.99,Downtown
+19/06/2026,10:36:13,TOTE-NAT,Canvas Tote Bag,2,22.00,Downtown
+20/06/2026,18:47:45,BEAN-GRY,Wool Beanie,3,16.50,Downtown
+20/06/2026,10:37:01,CT-WHT-M,Classic Tee - White,2,18.99,Downtown
+20/06/2026,15:25:45,BEAN-GRY,Wool Beanie,5,16.50,Downtown
+20/06/2026,19:15:06,TOTE-NAT,Canvas Tote Bag,1,22.00,Downtown
+20/06/2026,18:50:02,BEAN-GRY,Wool Beanie,5,16.50,Downtown
+20/06/2026,14:04:32,BELT-BRN,Leather Belt,5,29.99,Downtown
+21/06/2026,16:06:27,BELT-BRN,Leather Belt,1,29.99,Downtown
+21/06/2026,15:11:46,BELT-BRN,Leather Belt,4,29.99,Downtown
+21/06/2026,17:49:30,BEAN-GRY,Wool Beanie,5,16.50,Downtown
+21/06/2026,18:17:20,FH-GRY-L,Fleece Hoodie,4,47.00,Downtown
+21/06/2026,16:15:48,TOTE-NAT,Canvas Tote Bag,1,22.00,Downtown
+21/06/2026,15:21:01,FH-GRY-L,Fleece Hoodie,5,47.00,Downtown
+21/06/2026,12:22:51,FH-GRY-L,Fleece Hoodie,3,47.00,Downtown
+21/06/2026,18:44:56,BEAN-GRY,Wool Beanie,3,16.50,Downtown
+22/06/2026,10:15:46,CT-BLK-M,Classic Tee - Black,5,18.99,Downtown
+22/06/2026,12:44:30,RS-BLK-M,Running Shorts,4,24.99,Downtown
+22/06/2026,10:18:14,FH-GRY-L,Fleece Hoodie,4,47.00,Downtown
+22/06/2026,18:23:30,RS-BLK-M,Running Shorts,2,24.99,Downtown
+22/06/2026,17:21:22,BELT-BRN,Leather Belt,4,29.99,Downtown
+23/06/2026,12:07:46,FH-GRY-L,Fleece Hoodie,3,47.00,Downtown
+23/06/2026,17:48:44,TOTE-NAT,Canvas Tote Bag,3,22.00,Downtown
+23/06/2026,16:17:46,DJ-BLU-L,Denim Jacket,2,64.50,Downtown
+23/06/2026,13:14:23,BEAN-GRY,Wool Beanie,1,16.50,Downtown
+23/06/2026,17:08:17,DJ-BLU-L,Denim Jacket,,64.50,Downtown
+23/06/2026,20:08:40,CT-BLK-M,Classic Tee - Black,1,18.99,Downtown
+23/06/2026,18:18:30,FH-GRY-L,Fleece Hoodie,1,47.00,Downtown
+23/06/2026,09:16:55,FH-GRY-L,Fleece Hoodie,4,47.00,Downtown
+24/06/2026,10:36:40,CT-WHT-M,Classic Tee - White,1,18.99,Downtown
+24/06/2026,18:19:05,CT-BLK-M,Classic Tee - Black,2,18.99,Downtown
+24/06/2026,15:38:38,TOTE-NAT,Canvas Tote Bag,1,22.00,Downtown
+24/06/2026,16:19:55,TOTE-NAT,Canvas Tote Bag,5,22.00,Downtown
+24/06/2026,09:39:47,RS-BLK-M,Running Shorts,3,24.99,Downtown
+24/06/2026,13:42:05,CT-WHT-M,Classic Tee - White,2,18.99,Downtown
+25/06/2026,11:00:26,TOTE-NAT,Canvas Tote Bag,2,22.00,Downtown
+25/06/2026,09:14:18,FH-GRY-L,Fleece Hoodie,5,47.00,Downtown
+25/06/2026,12:59:16,BEAN-GRY,Wool Beanie,4,16.50,Downtown
+25/06/2026,12:41:09,TOTE-NAT,Canvas Tote Bag,4,22.00,Downtown
+26/06/2026,13:38:47,DJ-BLU-L,Denim Jacket,1,64.50,Downtown
+26/06/2026,20:19:44,BEAN-GRY,Wool Beanie,4,16.50,Downtown
+26/06/2026,16:28:05,RS-BLK-M,Running Shorts,3,24.99,Downtown
+26/06/2026,18:16:01,CT-BLK-M,Classic Tee - Black,4,18.99,Downtown
+26/06/2026,18:37:01,CT-WHT-M,Classic Tee - White,2,18.99,Downtown
+27/06/2026,11:30:33,BEAN-GRY,Wool Beanie,5,16.50,Downtown
+27/06/2026,18:27:40,FH-GRY-L,Fleece Hoodie,3,47.00,Downtown
+27/06/2026,15:21:20,FH-GRY-L,Fleece Hoodie,1,47.00,Downtown
+27/06/2026,20:31:18,CT-WHT-M,Classic Tee - White,2,18.99,Downtown
+27/06/2026,10:20:16,RS-BLK-M,Running Shorts,,24.99,Downtown
+27/06/2026,15:55:32,BELT-BRN,Leather Belt,1,29.99,Downtown
+27/06/2026,09:12:33,CT-BLK-M,Classic Tee - Black,5,18.99,Downtown
+27/06/2026,19:28:48,BELT-BRN,Leather Belt,5,29.99,Downtown
+27/06/2026,11:59:18,CT-BLK-M,Classic Tee - Black,2,18.99,Downtown
+28/06/2026,19:38:51,FH-GRY-L,Fleece Hoodie,,47.00,Downtown
+28/06/2026,09:35:26,TOTE-NAT,Canvas Tote Bag,2,22.00,Downtown
+28/06/2026,10:29:07,CT-WHT-M,Classic Tee - White,2,18.99,Downtown
+28/06/2026,13:32:45,DJ-BLU-L,Denim Jacket,4,64.50,Downtown
+28/06/2026,16:15:29,BEAN-GRY,Wool Beanie,4,16.50,Downtown
+28/06/2026,18:32:47,DJ-BLU-L,Denim Jacket,4,64.50,Downtown
+29/06/2026,15:21:59,CT-WHT-M,Classic Tee - White,3,18.99,Downtown
+29/06/2026,13:53:37,BEAN-GRY,Wool Beanie,1,16.50,Downtown
+29/06/2026,16:22:21,FH-GRY-L,Fleece Hoodie,2,47.00,Downtown
+29/06/2026,12:44:15,RS-BLK-M,Running Shorts,4,24.99,Downtown
+30/06/2026,15:02:20,RS-BLK-M,Running Shorts,2,24.99,Downtown
+30/06/2026,19:50:52,FH-GRY-L,Fleece Hoodie,4,47.00,Downtown
+30/06/2026,11:32:37,DJ-BLU-L,Denim Jacket,4,64.50,Downtown
+30/06/2026,16:06:33,BELT-BRN,Leather Belt,1,29.99,Downtown
+30/06/2026,15:55:41,FH-GRY-L,Fleece Hoodie,1,47.00,Downtown
+30/06/2026,13:21:39,DJ-BLU-L,Denim Jacket,1,64.50,Downtown
+30/06/2026,19:54:34,RS-BLK-M,Running Shorts,1,24.99,Downtown
+11/06/2026,19:45:56,RS-BLK-M,Running Shorts,2,24.99,Downtown
+11/06/2026,19:45:56,RS-BLK-M,Running Shorts,2,24.99,Downtown
+28/06/2026,17:02:39,FH-GRY-L,Fleece Hoodie,2,47.00,Downtown
+28/06/2026,17:02:39,FH-GRY-L,Fleece Hoodie,2,47.00,Downtown
+08/06/2026,19:43:58,CT-WHT-M,Classic Tee - White,2,18.99,Downtown
+08/06/2026,19:43:58,CT-WHT-M,Classic Tee - White,2,18.99,Downtown
+08/06/2026,20:05:27,BEAN-GRY,Wool Beanie,2,16.50,Downtown
+08/06/2026,20:05:27,BEAN-GRY,Wool Beanie,2,16.50,Downtown
+25/06/2026,19:45:55,CT-WHT-M,Classic Tee - White,2,18.99,Downtown
+25/06/2026,19:45:55,CT-WHT-M,Classic Tee - White,2,18.99,Downtown
+01/06/2026,10:36:40,DJ-BLU-L,Denim Jacket - White,3,18.99,Downtown
+29/06/2026,12:44:15,RS-BLK-M,Running Shorts,4,24.99,Downtown
+13/13/2026,13:21:39,DJ-WHT-L,Denim Jacket,1,64.50,Downtown
+11/06/2026,19:45:56,RS-BLK-M,Running Shorts,2,   ,Downtown

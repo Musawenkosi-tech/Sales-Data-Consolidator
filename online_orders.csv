@@ -1,0 +1,229 @@
+order_date,order_time,product_sku,product_title,quantity,price_usd,channel
+06-01-2026,18:26:11,leather-belt-brn,Leather Belt,1,29.99,Online
+06-01-2026,14:04:33,classic-tee-wht,Classic Tee - White,3,18.99,Online
+06-01-2026,16:02:40,classic-tee-blk,Classic Tee - Black,2,18.99,Online
+06-01-2026,13:47:01,running-shorts,Running Shorts,2,24.99,Online
+06-01-2026,14:15:46,leather-belt-brn,Leather Belt,1,29.99,Online
+06-01-2026,20:48:21,classic-tee-wht,Classic Tee - White,3,18.99,Online
+06-01-2026,14:34:21,denim-jacket-blu,Denim Jacket,1,64.5,Online
+06-01-2026,16:44:30,denim-jacket-blu,Denim Jacket,3,64.5,Online
+06-02-2026,20:49:29,denim-jacket-blu,Denim Jacket,1,64.5,Online
+06-02-2026,12:02:50,classic-tee-blk,Classic Tee - Black,2,18.99,Online
+06-02-2026,14:59:19,canvas-tote,Canvas Tote Bag,1,22.0,Online
+06-02-2026,16:16:02,running-shorts,Running Shorts,3,24.99,Online
+06-02-2026,14:55:49,canvas-tote,Canvas Tote Bag,2,22.0,Online
+06-02-2026,14:17:07,classic-tee-blk,Classic Tee - Black,3,18.99,Online
+06-02-2026,15:47:28,leather-belt-brn,Leather Belt,2,29.99,Online
+06-02-2026,11:31:44,running-shorts,Running Shorts,2,24.99,Online
+06-02-2026,17:17:51,fleece-hoodie-gry,Fleece Hoodie,2,47.0,Online
+06-02-2026,15:05:27,classic-tee-wht,Classic Tee - White,3,18.99,Online
+06-03-2026,13:20:06,denim-jacket-blu,Denim Jacket,3,64.5,Online
+06-03-2026,19:18:19,classic-tee-wht,Classic Tee - White,2,18.99,Online
+06-03-2026,20:27:10,fleece-hoodie-gry,Fleece Hoodie,3,47.0,Online
+06-03-2026,16:02:46,fleece-hoodie-gry,Fleece Hoodie,2,47.0,Online
+06-03-2026,15:17:40,leather-belt-brn,Leather Belt,3,29.99,Online
+06-03-2026,19:40:25,classic-tee-blk,Classic Tee - Black,1,18.99,Online
+06-03-2026,20:43:10,leather-belt-brn,Leather Belt,3,29.99,Online
+06-03-2026,18:43:50,classic-tee-blk,Classic Tee - Black,1,18.99,Online
+06-03-2026,11:04:15,fleece-hoodie-gry,Fleece Hoodie,1,47.0,Online
+06-03-2026,15:36:02,leather-belt-brn,Leather Belt,2,29.99,Online
+06-04-2026,14:28:48,fleece-hoodie-gry,Fleece Hoodie,2,47.0,Online
+06-04-2026,11:33:23,classic-tee-wht,Classic Tee - White,3,18.99,Online
+06-04-2026,19:17:15,running-shorts,Running Shorts,2,24.99,Online
+06-04-2026,20:11:31,classic-tee-wht,Classic Tee - White,1,18.99,Online
+06-04-2026,10:16:49,running-shorts,Running Shorts,3,24.99,Online
+06-04-2026,16:13:39,wool-beanie-gry,Wool Beanie,3,16.5,Online
+06-04-2026,16:12:07,wool-beanie-gry,Wool Beanie,3,16.5,Online
+06-04-2026,16:11:57,denim-jacket-blu,Denim Jacket,1,64.5,Online
+06-04-2026,19:54:20,fleece-hoodie-gry,Fleece Hoodie,1,47.0,Online
+06-05-2026,17:18:57,classic-tee-wht,Classic Tee - White,3,18.99,Online
+06-05-2026,20:45:59,wool-beanie-gry,Wool Beanie,1,16.5,Online
+06-05-2026,17:14:07,denim-jacket-blu,Denim Jacket,2,64.5,Online
+06-05-2026,12:50:31,canvas-tote,Canvas Tote Bag,1,22.0,Online
+06-05-2026,17:36:23,classic-tee-blk,Classic Tee - Black,2,18.99,Online
+06-05-2026,11:39:56,fleece-hoodie-gry,Fleece Hoodie,3,47.0,Online
+06-05-2026,13:25:45,classic-tee-wht,Classic Tee - White,1,18.99,Online
+06-05-2026,15:49:26,fleece-hoodie-gry,Fleece Hoodie,3,47.0,Online
+06-05-2026,14:41:04,classic-tee-wht,Classic Tee - White,1,18.99,Online
+06-06-2026,17:40:37,leather-belt-brn,Leather Belt,1,29.99,Online
+06-06-2026,15:32:58,denim-jacket-blu,Denim Jacket,1,64.5,Online
+06-06-2026,17:09:19,classic-tee-blk,Classic Tee - Black,1,18.99,Online
+06-06-2026,14:59:45,denim-jacket-blu,Denim Jacket,1,64.5,Online
+06-06-2026,17:57:18,canvas-tote,Canvas Tote Bag,2,22.0,Online
+06-06-2026,12:40:35,classic-tee-wht,Classic Tee - White,2,18.99,Online
+06-06-2026,19:19:39,wool-beanie-gry,Wool Beanie,1,16.5,Online
+06-06-2026,19:10:37,classic-tee-wht,Classic Tee - White,3,18.99,Online
+06-06-2026,19:39:46,denim-jacket-blu,Denim Jacket,1,64.5,Online
+06-07-2026,10:02:41,classic-tee-blk,Classic Tee - Black,1,18.99,Online
+06-07-2026,12:49:36,wool-beanie-gry,Wool Beanie,3,16.5,Online
+06-07-2026,19:01:31,running-shorts,Running Shorts,3,24.99,Online
+06-07-2026,13:30:15,wool-beanie-gry,Wool Beanie,3,16.5,Online
+06-07-2026,16:04:44,running-shorts,Running Shorts,2,24.99,Online
+06-07-2026,16:26:30,classic-tee-blk,Classic Tee - Black,1,18.99,Online
+06-08-2026,20:20:46,denim-jacket-blu,Denim Jacket,2,64.5,Online
+06-08-2026,11:48:23,leather-belt-brn,Leather Belt,2,29.99,Online
+06-08-2026,12:29:07,classic-tee-wht,Classic Tee - White,2,18.99,Online
+06-08-2026,12:09:06,wool-beanie-gry,Wool Beanie,2,16.5,Online
+06-08-2026,15:55:39,classic-tee-blk,Classic Tee - Black,2,18.99,Online
+06-08-2026,11:52:20,running-shorts,Running Shorts,1,24.99,Online
+06-09-2026,11:31:32,leather-belt-brn,Leather Belt,1,29.99,Online
+06-09-2026,13:31:01,fleece-hoodie-gry,Fleece Hoodie,2,47.0,Online
+06-09-2026,17:29:15,classic-tee-wht,Classic Tee - White,2,18.99,Online
+06-09-2026,14:03:03,canvas-tote,Canvas Tote Bag,3,22.0,Online
+06-09-2026,18:56:53,wool-beanie-gry,Wool Beanie,2,16.5,Online
+06-09-2026,17:00:54,fleece-hoodie-gry,Fleece Hoodie,2,47.0,Online
+06-09-2026,11:56:16,classic-tee-wht,Classic Tee - White,2,18.99,Online
+06-09-2026,14:02:25,leather-belt-brn,Leather Belt,2,29.99,Online
+06-09-2026,17:12:23,classic-tee-blk,Classic Tee - Black,3,18.99,Online
+06-10-2026,16:48:35,running-shorts,Running Shorts,3,24.99,Online
+06-10-2026,19:39:07,wool-beanie-gry,Wool Beanie,3,16.5,Online
+06-10-2026,15:23:50,denim-jacket-blu,Denim Jacket,1,64.5,Online
+06-10-2026,14:48:09,leather-belt-brn,Leather Belt,3,29.99,Online
+06-10-2026,17:02:02,running-shorts,Running Shorts,-1,24.99,Online
+06-11-2026,14:51:30,denim-jacket-blu,Denim Jacket,3,64.5,Online
+06-11-2026,18:57:32,fleece-hoodie-gry,Fleece Hoodie,1,47.0,Online
+06-11-2026,18:20:10,denim-jacket-blu,Denim Jacket,2,64.5,Online
+06-11-2026,20:53:19,running-shorts,Running Shorts,3,24.99,Online
+06-12-2026,18:19:30,fleece-hoodie-gry,Fleece Hoodie,3,47.0,Online
+06-12-2026,14:43:07,classic-tee-blk,Classic Tee - Black,2,18.99,Online
+06-12-2026,13:50:57,running-shorts,Running Shorts,3,24.99,Online
+06-12-2026,16:16:41,classic-tee-blk,Classic Tee - Black,3,18.99,Online
+06-12-2026,09:37:30,canvas-tote,Canvas Tote Bag,3,22.0,Online
+06-12-2026,19:46:39,denim-jacket-blu,Denim Jacket,3,64.5,Online
+06-12-2026,19:15:02,running-shorts,Running Shorts,1,24.99,Online
+06-12-2026,09:28:20,classic-tee-wht,Classic Tee - White,1,18.99,Online
+06-13-2026,17:49:39,canvas-tote,Canvas Tote Bag,2,22.0,Online
+06-13-2026,20:03:45,fleece-hoodie-gry,Fleece Hoodie,3,47.0,Online
+06-13-2026,12:35:20,denim-jacket-blu,Denim Jacket,3,64.5,Online
+06-13-2026,15:20:11,fleece-hoodie-gry,Fleece Hoodie,3,47.0,Online
+06-13-2026,14:34:22,fleece-hoodie-gry,Fleece Hoodie,3,47.0,Online
+06-13-2026,16:12:15,wool-beanie-gry,Wool Beanie,3,16.5,Online
+06-13-2026,13:14:19,wool-beanie-gry,Wool Beanie,3,16.5,Online
+06-14-2026,20:31:20,canvas-tote,Canvas Tote Bag,3,22.0,Online
+06-14-2026,17:59:59,fleece-hoodie-gry,Fleece Hoodie,2,47.0,Online
+06-14-2026,10:36:43,wool-beanie-gry,Wool Beanie,2,16.5,Online
+06-14-2026,14:49:51,running-shorts,Running Shorts,2,24.99,Online
+06-14-2026,09:18:45,denim-jacket-blu,Denim Jacket,2,64.5,Online
+06-14-2026,16:41:16,classic-tee-wht,Classic Tee - White,2,18.99,Online
+06-14-2026,12:52:34,fleece-hoodie-gry,Fleece Hoodie,1,47.0,Online
+06-14-2026,20:17:08,wool-beanie-gry,Wool Beanie,3,16.5,Online
+06-14-2026,20:37:15,classic-tee-wht,Classic Tee - White,3,18.99,Online
+06-14-2026,19:14:03,canvas-tote,Canvas Tote Bag,-1,22.0,Online
+06-15-2026,20:30:06,running-shorts,Running Shorts,2,24.99,Online
+06-15-2026,17:59:10,denim-jacket-blu,Denim Jacket,1,64.5,Online
+06-15-2026,16:30:41,running-shorts,Running Shorts,3,24.99,Online
+06-15-2026,14:18:41,canvas-tote,Canvas Tote Bag,2,22.0,Online
+06-15-2026,19:36:14,classic-tee-wht,Classic Tee - White,-1,18.99,Online
+06-16-2026,15:56:53,classic-tee-blk,Classic Tee - Black,1,18.99,Online
+06-16-2026,15:50:31,denim-jacket-blu,Denim Jacket,1,64.5,Online
+06-16-2026,13:56:02,denim-jacket-blu,Denim Jacket,3,64.5,Online
+06-16-2026,18:38:06,classic-tee-blk,Classic Tee - Black,2,18.99,Online
+06-16-2026,16:41:34,leather-belt-brn,Leather Belt,2,29.99,Online
+06-16-2026,17:29:17,fleece-hoodie-gry,Fleece Hoodie,1,47.0,Online
+06-16-2026,14:10:46,canvas-tote,Canvas Tote Bag,1,22.0,Online
+06-16-2026,13:45:11,fleece-hoodie-gry,Fleece Hoodie,3,47.0,Online
+06-16-2026,13:36:43,leather-belt-brn,Leather Belt,-1,29.99,Online
+06-17-2026,18:54:40,canvas-tote,Canvas Tote Bag,1,22.0,Online
+06-17-2026,17:20:05,running-shorts,Running Shorts,2,24.99,Online
+06-17-2026,10:11:08,running-shorts,Running Shorts,3,24.99,Online
+06-17-2026,12:00:16,fleece-hoodie-gry,Fleece Hoodie,2,47.0,Online
+06-17-2026,16:48:17,running-shorts,Running Shorts,1,24.99,Online
+06-17-2026,18:46:36,leather-belt-brn,Leather Belt,2,29.99,Online
+06-17-2026,19:23:44,classic-tee-blk,Classic Tee - Black,2,18.99,Online
+06-17-2026,19:07:29,canvas-tote,Canvas Tote Bag,1,22.0,Online
+06-17-2026,15:43:32,wool-beanie-gry,Wool Beanie,1,16.5,Online
+06-17-2026,10:40:58,wool-beanie-gry,Wool Beanie,3,16.5,Online
+06-18-2026,11:30:09,canvas-tote,Canvas Tote Bag,1,22.0,Online
+06-18-2026,18:23:26,fleece-hoodie-gry,Fleece Hoodie,3,47.0,Online
+06-18-2026,19:52:13,fleece-hoodie-gry,Fleece Hoodie,3,47.0,Online
+06-18-2026,18:55:50,canvas-tote,Canvas Tote Bag,3,22.0,Online
+06-18-2026,16:33:45,classic-tee-wht,Classic Tee - White,3,18.99,Online
+06-18-2026,18:07:03,leather-belt-brn,Leather Belt,1,29.99,Online
+06-19-2026,17:09:10,canvas-tote,Canvas Tote Bag,3,22.0,Online
+06-19-2026,16:07:43,leather-belt-brn,Leather Belt,3,29.99,Online
+06-19-2026,18:31:05,canvas-tote,Canvas Tote Bag,3,22.0,Online
+06-19-2026,16:08:32,fleece-hoodie-gry,Fleece Hoodie,1,47.0,Online
+06-19-2026,18:03:35,running-shorts,Running Shorts,2,24.99,Online
+06-19-2026,13:46:01,fleece-hoodie-gry,Fleece Hoodie,3,47.0,Online
+06-19-2026,09:47:13,running-shorts,Running Shorts,2,24.99,Online
+06-19-2026,15:22:44,classic-tee-wht,Classic Tee - White,1,18.99,Online
+06-19-2026,10:59:30,classic-tee-blk,Classic Tee - Black,-1,18.99,Online
+06-20-2026,11:49:08,wool-beanie-gry,Wool Beanie,2,16.5,Online
+06-20-2026,15:28:55,running-shorts,Running Shorts,2,24.99,Online
+06-20-2026,10:43:42,running-shorts,Running Shorts,2,24.99,Online
+06-20-2026,14:07:11,denim-jacket-blu,Denim Jacket,3,64.5,Online
+06-21-2026,12:53:00,denim-jacket-blu,Denim Jacket,3,64.5,Online
+06-21-2026,16:43:46,classic-tee-blk,Classic Tee - Black,2,18.99,Online
+06-21-2026,15:52:14,running-shorts,Running Shorts,3,24.99,Online
+06-21-2026,14:09:17,canvas-tote,Canvas Tote Bag,2,22.0,Online
+06-21-2026,10:02:51,canvas-tote,Canvas Tote Bag,3,22.0,Online
+06-21-2026,09:15:13,running-shorts,Running Shorts,3,24.99,Online
+06-21-2026,18:02:28,classic-tee-wht,Classic Tee - White,1,18.99,Online
+06-22-2026,20:02:25,classic-tee-blk,Classic Tee - Black,1,18.99,Online
+06-22-2026,17:13:48,fleece-hoodie-gry,Fleece Hoodie,1,47.0,Online
+06-22-2026,17:18:14,classic-tee-blk,Classic Tee - Black,1,18.99,Online
+06-22-2026,18:49:43,leather-belt-brn,Leather Belt,3,29.99,Online
+06-22-2026,13:56:09,leather-belt-brn,Leather Belt,1,29.99,Online
+06-22-2026,13:17:03,canvas-tote,Canvas Tote Bag,2,22.0,Online
+06-22-2026,19:27:35,denim-jacket-blu,Denim Jacket,3,64.5,Online
+06-22-2026,14:41:42,fleece-hoodie-gry,Fleece Hoodie,1,47.0,Online
+06-22-2026,14:44:26,running-shorts,Running Shorts,3,24.99,Online
+06-23-2026,17:30:15,running-shorts,Running Shorts,1,24.99,Online
+06-23-2026,20:09:51,canvas-tote,Canvas Tote Bag,2,22.0,Online
+06-23-2026,17:26:26,fleece-hoodie-gry,Fleece Hoodie,1,47.0,Online
+06-23-2026,12:16:13,denim-jacket-blu,Denim Jacket,2,64.5,Online
+06-23-2026,10:59:28,leather-belt-brn,Leather Belt,3,29.99,Online
+06-23-2026,17:46:53,leather-belt-brn,Leather Belt,1,29.99,Online
+06-23-2026,15:43:38,wool-beanie-gry,Wool Beanie,-1,16.5,Online
+06-24-2026,12:51:48,classic-tee-blk,Classic Tee - Black,1,18.99,Online
+06-24-2026,12:55:58,canvas-tote,Canvas Tote Bag,2,22.0,Online
+06-24-2026,09:13:59,leather-belt-brn,Leather Belt,2,29.99,Online
+06-24-2026,10:47:48,canvas-tote,Canvas Tote Bag,3,22.0,Online
+06-24-2026,20:38:45,fleece-hoodie-gry,Fleece Hoodie,1,47.0,Online
+06-24-2026,12:35:20,canvas-tote,Canvas Tote Bag,2,22.0,Online
+06-24-2026,16:34:41,wool-beanie-gry,Wool Beanie,2,16.5,Online
+06-24-2026,13:23:32,leather-belt-brn,Leather Belt,2,29.99,Online
+06-25-2026,16:48:53,classic-tee-wht,Classic Tee - White,3,18.99,Online
+06-25-2026,14:20:26,leather-belt-brn,Leather Belt,1,29.99,Online
+06-25-2026,12:47:09,classic-tee-blk,Classic Tee - Black,3,18.99,Online
+06-25-2026,17:59:37,classic-tee-blk,Classic Tee - Black,2,18.99,Online
+06-25-2026,11:12:21,running-shorts,Running Shorts,2,24.99,Online
+06-25-2026,18:53:15,canvas-tote,Canvas Tote Bag,2,22.0,Online
+06-25-2026,19:43:21,fleece-hoodie-gry,Fleece Hoodie,3,47.0,Online
+06-26-2026,19:47:31,fleece-hoodie-gry,Fleece Hoodie,3,47.0,Online
+06-26-2026,20:50:22,fleece-hoodie-gry,Fleece Hoodie,1,47.0,Online
+06-26-2026,20:34:31,denim-jacket-blu,Denim Jacket,1,64.5,Online
+06-26-2026,19:03:33,denim-jacket-blu,Denim Jacket,3,64.5,Online
+06-26-2026,19:03:48,classic-tee-blk,Classic Tee - Black,1,18.99,Online
+06-26-2026,11:53:40,classic-tee-blk,Classic Tee - Black,2,18.99,Online
+06-26-2026,20:09:00,canvas-tote,Canvas Tote Bag,1,22.0,Online
+06-26-2026,16:23:03,canvas-tote,Canvas Tote Bag,3,22.0,Online
+06-26-2026,16:01:00,fleece-hoodie-gry,Fleece Hoodie,3,47.0,Online
+06-26-2026,09:33:46,running-shorts,Running Shorts,1,24.99,Online
+06-27-2026,20:43:27,classic-tee-blk,Classic Tee - Black,3,18.99,Online
+06-27-2026,10:33:09,denim-jacket-blu,Denim Jacket,1,64.5,Online
+06-27-2026,18:33:16,canvas-tote,Canvas Tote Bag,1,22.0,Online
+06-27-2026,15:05:23,leather-belt-brn,Leather Belt,2,29.99,Online
+06-27-2026,18:15:44,running-shorts,Running Shorts,2,24.99,Online
+06-27-2026,19:52:54,canvas-tote,Canvas Tote Bag,2,22.0,Online
+06-27-2026,10:25:24,classic-tee-blk,Classic Tee - Black,-1,18.99,Online
+06-28-2026,19:00:44,fleece-hoodie-gry,Fleece Hoodie,1,47.0,Online
+06-28-2026,16:54:27,denim-jacket-blu,Denim Jacket,1,64.5,Online
+06-28-2026,10:57:33,leather-belt-brn,Leather Belt,3,29.99,Online
+06-28-2026,12:57:55,classic-tee-blk,Classic Tee - Black,1,18.99,Online
+06-28-2026,09:59:04,fleece-hoodie-gry,Fleece Hoodie,2,47.0,Online
+06-28-2026,18:42:02,wool-beanie-gry,Wool Beanie,3,16.5,Online
+06-28-2026,09:13:37,denim-jacket-blu,Denim Jacket,2,64.5,Online
+06-28-2026,10:19:10,running-shorts,Running Shorts,-1,24.99,Online
+06-29-2026,15:43:57,canvas-tote,Canvas Tote Bag,3,22.0,Online
+06-29-2026,20:08:50,leather-belt-brn,Leather Belt,2,29.99,Online
+06-29-2026,20:22:03,classic-tee-wht,Classic Tee - White,3,18.99,Online
+06-29-2026,12:53:04,classic-tee-wht,Classic Tee - White,2,18.99,Online
+06-29-2026,18:38:25,leather-belt-brn,Leather Belt,3,29.99,Online
+06-29-2026,19:17:50,leather-belt-brn,Leather Belt,1,29.99,Online
+06-29-2026,12:22:35,fleece-hoodie-gry,Fleece Hoodie,2,47.0,Online
+06-29-2026,11:43:37,running-shorts,Running Shorts,2,24.99,Online
+06-30-2026,20:04:05,wool-beanie-gry,Wool Beanie,1,16.5,Online
+06-30-2026,15:45:50,wool-beanie-gry,Wool Beanie,1,16.5,Online
+06-30-2026,15:20:23,denim-jacket-blu,Denim Jacket,3,64.5,Online
+06-30-2026,09:19:28,classic-tee-wht,Classic Tee - White,1,18.99,Online
